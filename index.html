@@ -1,22 +1,30 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pizzeria di BRUCE LEE</title>
+
     <link rel="stylesheet" href="css/style.css">
+
     <style>
         /* Nasconde le schede non attive */
         .tm-tab-content {
             display: none;
         }
+
+        /* Mostra solo la scheda attiva */
         .tm-tab-content.active {
             display: block;
         }
     </style>
 </head>
+
 <body>
     <div class="container">
+
         <!-- Header -->
         <header class="tm-header">
             <div class="tm-header-inner">
@@ -28,65 +36,76 @@
         <!-- Navigation Tabs -->
         <nav class="tm-nav">
             <ul class="tm-nav-ul">
-                <li class="tm-nav-li"><a href="#Pizze" class="tm-nav-link active" onclick="openTab(event, 'Pizze')">Pizze</a></li>
-                <li class="tm-nav-li"><a href="#Dolci" class="tm-nav-link" onclick="openTab(event, 'Dolci')">Dolci</a></li>
-                <li class="tm-nav-li"><a href="#Bevande" class="tm-nav-link" onclick="openTab(event, 'Bevande')">Bevande</a></li>
-                <li class="tm-nav-li"><a href="#Kebab" class="tm-nav-link" onclick="openTab(event, 'Kebab')">Kebab</a></li>
+
+                <li class="tm-nav-li">
+                    <a href="#Pizze"
+                       class="tm-nav-link active"
+                       onclick="openTab(event, 'Pizze')">
+                        Pizze
+                    </a>
+                </li>
+
+                <li class="tm-nav-li">
+                    <a href="#Dolci"
+                       class="tm-nav-link"
+                       onclick="openTab(event, 'Dolci')">
+                        Dolci
+                    </a>
+                </li>
+
+                <li class="tm-nav-li">
+                    <a href="#Bevande"
+                       class="tm-nav-link"
+                       onclick="openTab(event, 'Bevande')">
+                        Bevande
+                    </a>
+                </li>
+
+                <li class="tm-nav-li">
+                    <a href="#Kebab"
+                       class="tm-nav-link"
+                       onclick="openTab(event, 'Kebab')">
+                        Kebab
+                    </a>
+                </li>
+
             </ul>
         </nav>
 
         <!-- Menu Content -->
         <div class="tm-section">
 
-            <!-- elenco kebab -->
-            <div id="Kebab" class="tm-tab-content active">
-                <div class="tm-list">
-                    <!-- Gli studenti aggiungeranno qui i kebab-->
-                    <div class="tm-list-item">
-                        <img src="img/kebab-piccolo.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab piccolo<span class="tm-list-item-price">&euro;3.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello. </p>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/kebab-grande.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab grande<span class="tm-list-item-price">&euro;5.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello grande. </p>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/kebak-medio.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab medio<span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello medio . </p>
-                        </div>
-                    </div>
-            </div>
-            
-            <!-- elenco pizze -->
+            <!-- SEZIONE PIZZE -->
             <div id="Pizze" class="tm-tab-content active">
                 <div class="tm-list">
-                    <!-- Gli studenti aggiungeranno qui le pizze -->
+
                     <div class="tm-list-item">
-                        <p class="tm-placeholder-text">Sezione Pizze in attesa di implementazione...</p>
+                        <p class="tm-placeholder-text">
+                            Sezione Pizze in attesa di implementazione...
+                        </p>
                     </div>
+
                 </div>
             </div>
 
-            <!-- elenco dolci -->
+            <!-- SEZIONE DOLCI -->
             <div id="Dolci" class="tm-tab-content">
                 <div class="tm-list">
 
                     <!-- Dolce 1 -->
                     <div class="tm-list-item">
-                        <img src="img/dolce1.jpg" alt="Dolce 1" class="tm-list-item-img">
+                        <img src="img/dolce1.jpg"
+                             alt="Dolce 1"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
                             <h3 class="tm-list-item-name">
                                 DOLCE1
-                                <span class="tm-list-item-price">&euro;5.00</span>
+                                <span class="tm-list-item-price">
+                                    &euro;5.00
+                                </span>
                             </h3>
+
                             <p class="tm-list-item-description">
                                 buono.
                             </p>
@@ -95,12 +114,18 @@
 
                     <!-- Dolce 2 -->
                     <div class="tm-list-item">
-                        <img src="img/dolce2.jpg" alt="Dolce 2" class="tm-list-item-img">
+                        <img src="img/dolce2.jpg"
+                             alt="Dolce 2"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
                             <h3 class="tm-list-item-name">
                                 DOLCE2
-                                <span class="tm-list-item-price">&euro;4.50</span>
+                                <span class="tm-list-item-price">
+                                    &euro;4.50
+                                </span>
                             </h3>
+
                             <p class="tm-list-item-description">
                                 Molto buono.
                             </p>
@@ -109,12 +134,18 @@
 
                     <!-- Dolce 3 -->
                     <div class="tm-list-item">
-                        <img src="img/dolce3.jpg" alt="Dolce 3" class="tm-list-item-img">
+                        <img src="img/dolce3.jpg"
+                             alt="Dolce 3"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
                             <h3 class="tm-list-item-name">
                                 DOLCE3
-                                <span class="tm-list-item-price">&euro;5.50</span>
+                                <span class="tm-list-item-price">
+                                    &euro;5.50
+                                </span>
                             </h3>
+
                             <p class="tm-list-item-description">
                                 Buonismo.
                             </p>
@@ -124,45 +155,156 @@
                 </div>
             </div>
 
-            <!-- elenco bevande -->
+            <!-- SEZIONE BEVANDE -->
             <div id="Bevande" class="tm-tab-content">
                 <div class="tm-list">
+
+                    <!-- Caffe -->
                     <div class="tm-list-item">
-                        <img src="img/espresso.png" alt="Image" class="tm-list-item-img">
+                        <img src="img/espresso.png"
+                             alt="Caffe Espresso"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Caff&egrave; Espresso <span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">Miscela arabica di qualit&agrave; superiore. </p>
+                            <h3 class="tm-list-item-name">
+                                Caff&egrave; Espresso
+                                <span class="tm-list-item-price">
+                                    &euro;2.50
+                                </span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Miscela arabica di qualit&agrave; superiore.
+                            </p>
                         </div>
                     </div>
+
+                    <!-- Aranciata -->
                     <div class="tm-list-item">
-                        <img src="img/aranciata.png" alt="Image" class="tm-list-item-img">
+                        <img src="img/aranciata.png"
+                             alt="Aranciata"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">aranciata<span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">Miscela di arance marocchine di qualit&agrave; superiore. </p>
+                            <h3 class="tm-list-item-name">
+                                Aranciata
+                                <span class="tm-list-item-price">
+                                    &euro;2.50
+                                </span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Miscela di arance marocchine di qualit&agrave; superiore.
+                            </p>
                         </div>
                     </div>
+
+                </div>
+            </div>
+
+            <!-- SEZIONE KEBAB -->
+            <div id="Kebab" class="tm-tab-content">
+                <div class="tm-list">
+
+                    <!-- Kebab piccolo -->
+                    <div class="tm-list-item">
+                        <img src="img/kebab-piccolo.png"
+                             alt="Kebab piccolo"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                Kebab piccolo
+                                <span class="tm-list-item-price">
+                                    &euro;3.50
+                                </span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kebab grande -->
+                    <div class="tm-list-item">
+                        <img src="img/kebab-grande.png"
+                             alt="Kebab grande"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                Kebab grande
+                                <span class="tm-list-item-price">
+                                    &euro;5.50
+                                </span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello grande.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kebab medio -->
+                    <div class="tm-list-item">
+                        <img src="img/kebak-medio.png"
+                             alt="Kebab medio"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                Kebab medio
+                                <span class="tm-list-item-price">
+                                    &euro;2.50
+                                </span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello medio.
+                            </p>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
         </div>
         <!-- end Menu Page -->
+
     </div>
 
+    <!-- JavaScript per cambiare scheda -->
     <script>
         function openTab(evt, tabName) {
+
             evt.preventDefault();
-            var i, tabcontent, tablinks;
+
+            var i;
+            var tabcontent;
+            var tablinks;
+
+            // Nasconde tutte le schede
             tabcontent = document.getElementsByClassName("tm-tab-content");
+
             for (i = 0; i < tabcontent.length; i++) {
                 tabcontent[i].classList.remove("active");
             }
+
+            // Rimuove active da tutti i link
             tablinks = document.getElementsByClassName("tm-nav-link");
+
             for (i = 0; i < tablinks.length; i++) {
                 tablinks[i].classList.remove("active");
             }
+
+            // Mostra la scheda selezionata
             document.getElementById(tabName).classList.add("active");
+
+            // Attiva il link selezionato
             evt.currentTarget.classList.add("active");
         }
     </script>
+
 </body>
 </html>
