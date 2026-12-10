@@ -1,24 +1,33 @@
 
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pizzeria di BRUCE LEE</title>
+
     <link rel="stylesheet" href="css/style.css">
+
     <style>
-        /* Nasconde le schede non attive */
+        
         .tm-tab-content {
             display: none;
         }
+
+        
         .tm-tab-content.active {
             display: block;
         }
     </style>
 </head>
+
 <body>
+
     <div class="container">
-        <!-- Header -->
+
+        <!-- HEADER -->
         <header class="tm-header">
             <div class="tm-header-inner">
                 <span class="tm-site-icon">☕</span>
@@ -26,8 +35,9 @@
             </div>
         </header>
 
-        <!-- Navigation Tabs -->
-        <nav class="tm-nav">
+
+         
+         <nav class="tm-nav">
             <ul class="tm-nav-ul">
                 <li class="tm-nav-li"><a href="#Pizze" class="tm-nav-link active" onclick="openTab(event, 'Pizze')">Pizze</a></li>
                 <li class="tm-nav-li"><a href="#Dolci" class="tm-nav-link" onclick="openTab(event, 'Dolci')">Dolci</a></li>
@@ -36,146 +46,345 @@
             </ul>
         </nav>
 
-        <!-- Menu Content -->
+
+        
         <div class="tm-section">
 
-            <!-- elenco kebab -->
+
+            
+            <!-- ELENCO KEBAB -->
+            
+
             <div id="Kebab" class="tm-tab-content">
+
                 <div class="tm-list">
-                    <!-- Gli studenti aggiungeranno qui i kebab-->
+
+                    <!-- KEBAB PICCOLO -->
                     <div class="tm-list-item">
-                        <img src="img/kebab-piccolo.png" alt="Image" class="tm-list-item-img">
+                        <img src="img/kebab-piccolo.png"
+                             alt="Kebab piccolo"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab piccolo<span class="tm-list-item-price">&euro;3.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello. </p>
+                            <h3 class="tm-list-item-name">
+                                Kebab piccolo
+                                <span class="tm-list-item-price">&euro;3.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello.
+                            </p>
                         </div>
                     </div>
+
+
+                    <!-- KEBAB GRANDE -->
                     <div class="tm-list-item">
-                        <img src="img/kebab-grande.png" alt="Image" class="tm-list-item-img">
+                        <img src="img/kebab-grande.png"
+                             alt="Kebab grande"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab grande<span class="tm-list-item-price">&euro;5.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello grande. </p>
+                            <h3 class="tm-list-item-name">
+                                Kebab grande
+                                <span class="tm-list-item-price">&euro;5.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello grande.
+                            </p>
                         </div>
                     </div>
+
+
+                    <!-- KEBAB MEDIO -->
                     <div class="tm-list-item">
-                        <img src="img/kebak-medio.png" alt="Image" class="tm-list-item-img">
+                        <img src="img/kebak-medio.png"
+                             alt="Kebab medio"
+                             class="tm-list-item-img">
+
                         <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name"> Kebab medio<span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">sharmawa di agnello medio . </p>
+                            <h3 class="tm-list-item-name">
+                                Kebab medio
+                                <span class="tm-list-item-price">&euro;2.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sharmawa di agnello medio.
+                            </p>
                         </div>
                     </div>
+
                 </div>
+            </div>
+
+
+            
+            <!-- ELENCO PIZZE -->
+            
+
+            <div id="Pizze" class="tm-tab-content active">
+
+                <div class="tm-list">
+
+                    <!-- PIZZA MARGHERITA -->
+                    <div class="tm-list-item">
+                        <img src="img/pizza-marghe.png"
+                             alt="Pizza margherita"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                pizza margherita
+                                <span class="tm-list-item-price">&euro; 13.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                pizza margherita di altissima qualità
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- PIZZA CAPRICCIOSA -->
+                    <div class="tm-list-item">
+                        <img src="img/pizza-capri.png"
+                             alt="Pizza capricciosa"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                pizza capricciosa
+                                <span class="tm-list-item-price">&euro;14.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                pizza capricciosa di altissima qualità
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- PIZZA BIANCANEVE -->
+                    <div class="tm-list-item">
+                        <img src="img/pizza-neve.png"
+                             alt="Pizza biancaneve"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                pizza biancaneve
+                                <span class="tm-list-item-price">&euro;14.00</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                pizza biancaneve con i 7 nani di altissima qualità
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- FINE PIZZE -->
+
+
+            
+            <!-- ELENCO DOLCI -->
+            
+
+            <div id="Dolci" class="tm-tab-content">
+
+                <div class="tm-list">
+
+                    <!-- DOLCE 1 -->
+                    <div class="tm-list-item">
+                        <img src="img/dolce1.jpg"
+                             alt="Sacher"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                sacher
+                                <span class="tm-list-item-price">&euro;5.00</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                sacher di altissima qualità.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- DOLCE 2 -->
+                    <div class="tm-list-item">
+                        <img src="img/dolce2.jpg"
+                             alt="Tiramisù"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                tiramisù
+                                <span class="tm-list-item-price">&euro;4.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                tiramisù di altissima qualità.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- DOLCE 3 -->
+                    <div class="tm-list-item">
+                        <img src="img/dolce3.jpg"
+                             alt="Budino di riso"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                Budino di riso
+                                <span class="tm-list-item-price">&euro;5.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Budino di riso di altissima qualità.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- DOLCE 4 -->
+                    <div class="tm-list-item">
+                        <img src="img/dolce4.jpeg"
+                             alt="Dolce"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                DOLCE2
+                                <span class="tm-list-item-price">&euro;6.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Molto Buonismo.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- FINE DOLCI -->
+
+
+            
+            <!-- ELENCO BEVANDE -->
+            
+
+            <div id="Bevande" class="tm-tab-content">
+
+                <div class="tm-list">
+
+                    <!-- CAFFÈ ESPRESSO -->
+                    <div class="tm-list-item">
+                        <img src="img/espresso.png"
+                             alt="Caffè espresso"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                Caff&egrave; Espresso
+                                <span class="tm-list-item-price">&euro;2.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Miscela arabica di qualit&agrave; superiore.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- ARANCIATA -->
+                    <div class="tm-list-item">
+                        <img src="img/aranciata.png"
+                             alt="Aranciata"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                aranciata
+                                <span class="tm-list-item-price">&euro;2.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Miscela di arance italiane di qualit&agrave; superiore.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- REDBULL -->
+                    <div class="tm-list-item">
+                        <img src="img/redbull.png"
+                             alt="Redbull"
+                             class="tm-list-item-img">
+
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">
+                                redbull
+                                <span class="tm-list-item-price">&euro;3.50</span>
+                            </h3>
+
+                            <p class="tm-list-item-description">
+                                Redbull ti mette le aliiii (non provare a volare)
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
             </div>
             
-            <!-- elenco pizze -->
-            <div id="Pizze" class="tm-tab-content active">
-                <div class="tm-list">
-                <div class="tm-list-item">
-                    <img src="img/pizza-marghe.png" alt="Image" class="tm-list-item-img">
-                    <div class="tm-black-bg tm-list-item-text">
-                        <h3 class="tm-list-item-name">pizza margherita <span class="tm-list-item-price">&euro; 13.50</span></h3>
-                        <p class="tm-list-item-description">pizza margherita di altissima qualità </p>
-                    </div>
-                </div>
-                <div class="tm-list-item">
-                    <img src="img/pizza-capri.png" alt="Image" class="tm-list-item-img">
-                    <div class="tm-black-bg tm-list-item-text">
-                        <h3 class="tm-list-item-name">pizza capricciosa <span class="tm-list-item-price">&euro;14.50</span></h3>
-                        <p class="tm-list-item-description">pizza capricciosa di altissima qualità </p>
-                    </div>
-                </div>
-                <div class="tm-list-item">
-                    <img src="img/pizza-neve.png" alt="Image" class="tm-list-item-img">
-                    <div class="tm-black-bg tm-list-item-text">
-                        <h3 class="tm-list-item-name">pizza biancaneve <span class="tm-list-item-price">&euro;14.00</span></h3>
-                        <p class="tm-list-item-description">pizza biancaneve con i 7 nani di altissima qualità </p>
-                    </div>
-                </div>
-            </div>
 
-            <!-- elenco dolci -->
-            <div id="Dolci" class="tm-tab-content">
-                <div class="tm-list">
-                    <!-- Dolce 1 -->
-                    <div class="tm-list-item">
-                        <img src="img/dolce1.jpg" alt="Dolce 1" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">sacher<span class="tm-list-item-price">&euro;5.00</span></h3>
-                            <p class="tm-list-item-description">sacher di altissima qualità.</p>
-                        </div>
-                    </div>
-                    <!-- Dolce 2 -->
-                    <div class="tm-list-item">
-                        <img src="img/dolce2.jpg" alt="Dolce 2" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">tiramisù<span class="tm-list-item-price">&euro;4.50</span></h3>
-                            <p class="tm-list-item-description">tiramisù di altissima qualità.</p>
-                        </div>
-                    </div>
-                    <!-- Dolce 3 -->
-                    <div class="tm-list-item">
-                        <img src="img/dolce3.jpg" alt="Dolce 3" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Budino di riso<span class="tm-list-item-price">&euro;5.50</span></h3>
-                            <p class="tm-list-item-description">Budino di riso di altissima qualità.</p>
-                        </div>
-                    </div>
-                    <!-- Dolce 4 -->
-                    <div class="tm-list-item">
-                        <img src="img/dolce4.jpeg" alt="Dolce 2" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">DOLCE2<span class="tm-list-item-price">&euro;6.50</span></h3>
-                            <p class="tm-list-item-description">Molto Buonismo.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <!-- elenco bevande -->
-            <div id="Bevande" class="tm-tab-content">
-                <div class="tm-list">
-                    <div class="tm-list-item">
-                        <img src="img/espresso.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Caff&egrave; Espresso <span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">Miscela arabica di qualit&agrave; superiore. </p>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/aranciata.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">aranciata<span class="tm-list-item-price">&euro;2.50</span></h3>
-                            <p class="tm-list-item-description">Miscela di arance italiane di qualit&agrave; superiore. </p>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/redbull.png" alt="Image" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">redbull<span class="tm-list-item-price">&euro;3.50</span></h3>
-                            <p class="tm-list-item-description"> Redbull ti mette le aliiii(non provare a volare) </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
-        <!-- end Menu Page -->
-    </div>
+        
 
+    </div>
+    
     <script>
+
         function openTab(evt, tabName) {
+
             evt.preventDefault();
-            var i, tabcontent, tablinks;
+
+            var i;
+            var tabcontent;
+            var tablinks;
+
+            
             tabcontent = document.getElementsByClassName("tm-tab-content");
+
             for (i = 0; i < tabcontent.length; i++) {
                 tabcontent[i].classList.remove("active");
             }
+
+            
             tablinks = document.getElementsByClassName("tm-nav-link");
+
             for (i = 0; i < tablinks.length; i++) {
                 tablinks[i].classList.remove("active");
             }
+
+            
             document.getElementById(tabName).classList.add("active");
+
             evt.currentTarget.classList.add("active");
+
         }
+
     </script>
+
 </body>
 </html>
